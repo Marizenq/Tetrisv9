@@ -1,0 +1,4 @@
+{
+  "java.project.sourcePaths": ["src"],
+  "java.project.referencedLibraries": ["libs\\sqlite-jdbc-3.51.0.0.jar"]
+}
